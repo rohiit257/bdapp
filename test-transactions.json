@@ -1,0 +1,92 @@
+[
+  {
+    "userId": "583782",
+    "amount": 99999999,
+    "currency": "USD",
+    "location": "INDIA"
+  },
+  {
+    "userId": "583782",
+    "amount": 5000,
+    "currency": "USD", 
+    "location": "USA"
+  },
+  {
+    "userId": "583782",
+    "amount": 3000,
+    "currency": "USD",
+    "location": "USA"
+  },
+  {
+    "userId": "583782",
+    "amount": 2500,
+    "currency": "USD",
+    "location": "USA"
+  },
+  {
+    "userId": "583782",
+    "amount": 1800,
+    "currency": "USD",
+    "location": "USA"
+  },
+  {
+    "userId": "583782",
+    "amount": 2200,
+    "currency": "USD",
+    "location": "USA"
+  },
+  {
+    "userId": "user123",
+    "amount": 15000,
+    "currency": "USD",
+    "location": "New York"
+  },
+  {
+    "userId": "user123",
+    "amount": 500,
+    "currency": "USD",
+    "location": "London"
+  },
+  {
+    "userId": "user456",
+    "amount": 800,
+    "currency": "USD",
+    "location": "Tokyo"
+  },
+  {
+    "userId": "user456",
+    "amount": 1200,
+    "currency": "USD",
+    "location": "Tokyo"
+  },
+  {
+    "userId": "user456",
+    "amount": 900,
+    "currency": "USD",
+    "location": "Tokyo"
+  },
+  {
+    "userId": "user456",
+    "amount": 750,
+    "currency": "USD",
+    "location": "Tokyo"
+  },
+  {
+    "userId": "user456",
+    "amount": 650,
+    "currency": "USD",
+    "location": "Tokyo"
+  },
+  {
+    "userId": "user789",
+    "amount": 25000,
+    "currency": "USD",
+    "location": "Dubai"
+  },
+  {
+    "userId": "user789",
+    "amount": 300,
+    "currency": "USD",
+    "location": "Singapore"
+  }
+]
